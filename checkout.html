@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Оформление заказа - Fibo Pasta Bar</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/checkout.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-main">
+                <a href="index.html" class="logo">
+                    <div class="logo-icon">
+                        <span class="logo-text">fib</span>
+                        <span class="logo-o">o</span>
+                    </div>
+                    <span class="logo-subtitle">pasta bar</span>
+                </a>
+                <nav class="nav">
+                    <ul class="nav-list">
+                        <li><a href="index.html">Главная</a></li>
+                        <li><a href="index.html#pasta">Меню</a></li>
+                        <li><a href="index.html#promo">Акции</a></li>
+                        <li><a href="index.html#contacts">Контакты</a></li>
+                    </ul>
+                </nav>
+                <button class="cart-btn" onclick="window.location.href='index.html'">
+                    <span class="cart-text">Вернуться</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Checkout Progress -->
+    <section class="checkout-progress">
+        <div class="container">
+            <div class="progress-steps">
+                <div class="step completed">
+                    <div class="step-number"><i class="fas fa-check"></i></div>
+                    <span class="step-label">Корзина</span>
+                </div>
+                <div class="step-line completed"></div>
+                <div class="step active">
+                    <div class="step-number">2</div>
+                    <span class="step-label">Оформление заказа</span>
+                </div>
+                <div class="step-line"></div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <span class="step-label">Заказ принят</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Checkout Content -->
+    <main class="checkout-page">
+        <div class="container">
+            <div class="checkout-grid">
+                <!-- Left Column - Form -->
+                <div class="checkout-form">
+                    <h1>Оформление заказа</h1>
+                    
+                    <!-- Contact Info -->
+                    <section class="form-section">
+                        <h2><span class="section-num">1</span> Контактная информация</h2>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Имя *</label>
+                                <input type="text" id="firstName" placeholder="Иван" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Фамилия *</label>
+                                <input type="text" id="lastName" placeholder="Иванов" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Телефон *</label>
+                                <input type="tel" id="phone" placeholder="+7 (999) 999-99-99" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Email</label>
+                                <input type="email" id="email" placeholder="example@mail.ru">
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- Delivery -->
+                    <section class="form-section">
+                        <h2><span class="section-num">2</span> Доставка</h2>
+                        <div class="delivery-tabs">
+                            <button class="delivery-tab active" data-type="delivery">
+                                <i class="fas fa-truck"></i>
+                                Доставка
+                            </button>
+                            <button class="delivery-tab" data-type="pickup">
+                                <i class="fas fa-store"></i>
+                                Самовывоз
+                            </button>
+                        </div>
+                        
+                        <div class="delivery-content" id="deliveryContent">
+                            <div class="form-group">
+                                <label>Адрес доставки *</label>
+                                <input type="text" id="address" placeholder="ул. Примерная, д. 1, кв. 1">
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label>Квартира / Офис</label>
+                                    <input type="text" id="apartment" placeholder="101">
+                                </div>
+                                <div class="form-group">
+                                    <label>Подъезд</label>
+                                    <input type="text" id="entrance" placeholder="1">
+                                </div>
+                                <div class="form-group">
+                                    <label>Этаж</label>
+                                    <input type="text" id="floor" placeholder="5">
+                                </div>
+                                <div class="form-group">
+                                    <label>Домофон</label>
+                                    <input type="text" id="intercom" placeholder="123">
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label>Время доставки</label>
+                                <select id="deliveryTime">
+                                    <option value="asap">Как можно скорее</option>
+                                    <option value="12:00">12:00 - 13:00</option>
+                                    <option value="13:00">13:00 - 14:00</option>
+                                    <option value="14:00">14:00 - 15:00</option>
+                                    <option value="15:00">15:00 - 16:00</option>
+                                    <option value="16:00">16:00 - 17:00</option>
+                                    <option value="17:00">17:00 - 18:00</option>
+                                    <option value="18:00">18:00 - 19:00</option>
+                                    <option value="19:00">19:00 - 20:00</option>
+                                    <option value="20:00">20:00 - 21:00</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="pickup-content" id="pickupContent" style="display: none;">
+                            <div class="pickup-address">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <div>
+                                    <strong>Москва, ул. Примерная, 1</strong>
+                                    <p>Ежедневно с 10:00 до 22:00</p>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- Payment -->
+                    <section class="form-section">
+                        <h2><span class="section-num">3</span> Способ оплаты</h2>
+                        <div class="payment-methods">
+                            <label class="payment-method">
+                                <input type="radio" name="payment" value="card" checked>
+                                <span class="method-icon"><i class="fas fa-credit-card"></i></span>
+                                <span class="method-text">Картой онлайн</span>
+                            </label>
+                            <label class="payment-method">
+                                <input type="radio" name="payment" value="cash">
+                                <span class="method-icon"><i class="fas fa-money-bill-wave"></i></span>
+                                <span class="method-text">Наличными курьеру</span>
+                            </label>
+                            <label class="payment-method">
+                                <input type="radio" name="payment" value="terminal">
+                                <span class="method-icon"><i class="fas fa-calculator"></i></span>
+                                <span class="method-text">Картой курьеру</span>
+                            </label>
+                        </div>
+                    </section>
+
+                    <!-- Comment -->
+                    <section class="form-section">
+                        <h2><span class="section-num">4</span> Комментарий к заказу</h2>
+                        <div class="form-group">
+                            <textarea id="comment" rows="3" placeholder="Особые пожелания, код домофона и т.д."></textarea>
+                        </div>
+                    </section>
+                </div>
+
+                <!-- Right Column - Order Summary -->
+                <div class="checkout-summary">
+                    <div class="summary-card">
+                        <h3>Ваш заказ</h3>
+                        <div class="summary-items" id="summaryItems">
+                            <!-- Items will be loaded here -->
+                        </div>
+                        <div class="summary-promo">
+                            <input type="text" id="promoCode" placeholder="Промокод">
+                            <button onclick="applyPromo()">Применить</button>
+                        </div>
+                        <div class="summary-totals">
+                            <div class="total-row">
+                                <span>Сумма заказа</span>
+                                <span id="subtotal">0 ₽</span>
+                            </div>
+                            <div class="total-row">
+                                <span>Доставка</span>
+                                <span id="deliveryCost">Бесплатно</span>
+                            </div>
+                            <div class="total-row discount" id="discountRow" style="display: none;">
+                                <span>Скидка</span>
+                                <span id="discountAmount">-0 ₽</span>
+                            </div>
+                            <div class="total-row final">
+                                <span>Итого к оплате</span>
+                                <span id="finalTotal">0 ₽</span>
+                            </div>
+                        </div>
+                        <button class="btn-place-order" onclick="placeOrder()">
+                            Оформить заказ
+                        </button>
+                        <p class="privacy-text">
+                            Нажимая кнопку, вы соглашаетесь с 
+                            <a href="#">условиями обработки персональных данных</a>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p class="copyright">Наша пицца приносит счастье © 2021</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Notification -->
+    <div class="notification" id="notification">
+        <i class="fas fa-check-circle"></i>
+        <span id="notificationText"></span>
+    </div>
+
+    <script src="js/checkout.js"></script>
+</body>
+</html>

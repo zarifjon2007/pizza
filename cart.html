@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Корзина - Fibo Pasta Bar</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/cart.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-main">
+                <a href="index.html" class="logo">
+                    <div class="logo-icon">
+                        <span class="logo-text">fib</span>
+                        <span class="logo-o">o</span>
+                    </div>
+                    <span class="logo-subtitle">pasta bar</span>
+                </a>
+                <nav class="nav">
+                    <ul class="nav-list">
+                        <li><a href="index.html">Пицца</a></li>
+                        <li><a href="#">Паста</a></li>
+                        <li><a href="#">Супы</a></li>
+                        <li><a href="#">Салаты</a></li>
+                        <li><a href="#">Напитки</a></li>
+                        <li><a href="#">Десерты</a></li>
+                        <li><a href="#">Бакалея</a></li>
+                        <li><a href="#">Антипасти</a></li>
+                        <li><a href="#">Акции</a></li>
+                        <li><a href="#">Комбо</a></li>
+                        <li><a href="#">Контакты</a></li>
+                        <li><a href="#">Войти</a></li>
+                    </ul>
+                </nav>
+                <button class="cart-btn active">
+                    <span class="cart-text">Корзина</span>
+                    <span class="cart-count">| 1</span>
+                </button>
+                <button class="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Cart Progress -->
+    <section class="cart-progress">
+        <div class="container">
+            <div class="progress-steps">
+                <div class="step active">
+                    <div class="step-number">1</div>
+                    <span class="step-label">Корзина</span>
+                </div>
+                <div class="step-line"></div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <span class="step-label">Оформление заказа</span>
+                </div>
+                <div class="step-line"></div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <span class="step-label">Заказ принят</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cart Content -->
+    <main class="cart-page">
+        <div class="container">
+            <h1 class="cart-title">Корзина</h1>
+            
+            <!-- Cart Items -->
+            <div class="cart-items">
+                <div class="cart-item">
+                    <div class="item-image">
+                        <img src="https://images.unsplash.com/photo-1628840042765-356cda07504e?w=80&h=80&fit=crop" alt="Пицца">
+                    </div>
+                    <div class="item-details">
+                        <h3 class="item-name">Пепперони</h3>
+                        <p class="item-desc">Классическая пицца с острой колбасой пепперони, моцареллой и томатным соусом</p>
+                    </div>
+                    <div class="item-price">120 ₽</div>
+                    <div class="item-quantity">
+                        <button class="qty-btn minus">-</button>
+                        <span class="qty-value">1</span>
+                        <button class="qty-btn plus">+</button>
+                    </div>
+                    <button class="item-remove">
+                        <i class="fas fa-times"></i>
+                    </button>
+                </div>
+
+                <div class="cart-item">
+                    <div class="item-image">
+                        <img src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=80&h=80&fit=crop" alt="Пицца">
+                    </div>
+                    <div class="item-details">
+                        <h3 class="item-name">Пепперони</h3>
+                        <p class="item-desc">Классическая пицца с острой колбасой пепперони, моцареллой и томатным соусом</p>
+                    </div>
+                    <div class="item-price">120 ₽</div>
+                    <div class="item-quantity">
+                        <button class="qty-btn minus">-</button>
+                        <span class="qty-value">1</span>
+                        <button class="qty-btn plus">+</button>
+                    </div>
+                    <button class="item-remove">
+                        <i class="fas fa-times"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Add to Order Section -->
+            <section class="add-to-order">
+                <h2 class="section-subtitle">Добавить к заказу?</h2>
+                <div class="add-items-slider">
+                    <button class="slider-arrow prev">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                    <div class="add-items-grid">
+                        <div class="add-item">
+                            <div class="add-item-img">
+                                <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=100&h=100&fit=crop" alt="Гавайская пицца">
+                            </div>
+                            <p class="add-item-name">Молочный коктейль с пряным яб...</p>
+                            <span class="add-item-price">от 120 ₽</span>
+                        </div>
+                        <div class="add-item">
+                            <div class="add-item-img">
+                                <img src="https://images.unsplash.com/photo-1593560708920-61dd98c46a4e?w=100&h=100&fit=crop" alt="Диабло пицца">
+                            </div>
+                            <p class="add-item-name">Молочный коктейль с пряным яб...</p>
+                            <span class="add-item-price">от 120 ₽</span>
+                        </div>
+                        <div class="add-item">
+                            <div class="add-item-img">
+                                <img src="https://images.unsplash.com/photo-1593560708920-61dd98c46a4e?w=100&h=100&fit=crop" alt="Диабло пицца">
+                            </div>
+                            <p class="add-item-name">Молочный коктейль с пряным яб...</p>
+                            <span class="add-item-price">от 120 ₽</span>
+                        </div>
+                    </div>
+                    <button class="slider-arrow next">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                </div>
+            </section>
+
+            <!-- Sauces Section -->
+            <section class="sauces-section">
+                <h2 class="section-subtitle yellow">Соусы к бортикам и закускам</h2>
+                <div class="sauces-grid">
+                    <div class="sauce-card">
+                        <div class="sauce-img">
+                            <img src="https://images.unsplash.com/photo-1571407970349-bc81e7e96d47?w=80&h=80&fit=crop" alt="Грибная пицца">
+                        </div>
+                        <span class="sauce-name">Сырный соус</span>
+                        <span class="sauce-price">от 120 ₽</span>
+                    </div>
+                    <div class="sauce-card">
+                        <div class="sauce-img">
+                            <img src="https://images.unsplash.com/photo-1585238342024-78d387f4a707?w=80&h=80&fit=crop" alt="Карбонара пицца">
+                        </div>
+                        <span class="sauce-name">Барбекю</span>
+                        <span class="sauce-price">от 120 ₽</span>
+                    </div>
+                    <div class="sauce-card">
+                        <div class="sauce-img">
+                            <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=80&h=80&fit=crop" alt="4 сыра пицца">
+                        </div>
+                        <span class="sauce-name">Ранч</span>
+                        <span class="sauce-price">от 120 ₽</span>
+                    </div>
+                    <div class="sauce-card">
+                        <div class="sauce-img">
+                            <img src="https://images.unsplash.com/photo-1604382354936-07c5d9983bd3?w=80&h=80&fit=crop" alt="Мясная пицца">
+                        </div>
+                        <span class="sauce-name">Сгущенка</span>
+                        <span class="sauce-price">от 120 ₽</span>
+                    </div>
+                    <div class="sauce-card">
+                        <div class="sauce-img">
+                            <img src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=80&h=80&fit=crop" alt="Маргарита пицца">
+                        </div>
+                        <span class="sauce-name">Малиновое варенье</span>
+                        <span class="sauce-price">от 120 ₽</span>
+                    </div>
+                    <div class="sauce-card">
+                        <div class="sauce-img">
+                            <img src="https://images.unsplash.com/photo-1571407970349-bc81e7e96d47?w=80&h=80&fit=crop" alt="Грибная пицца">
+                        </div>
+                        <span class="sauce-name">Сырный соус</span>
+                        <span class="sauce-price">от 120 ₽</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Promo and Total -->
+            <div class="cart-bottom">
+                <div class="promo-section">
+                    <h3 class="promo-title">Промокод</h3>
+                    <div class="promo-input-group">
+                        <input type="text" class="promo-input" placeholder="Введите промокод">
+                        <button class="btn-promo-apply">Применить</button>
+                    </div>
+                </div>
+                <div class="cart-total-section">
+                    <div class="total-row">
+                        <span class="total-label">Сумма заказа:</span>
+                        <span class="total-price">1 048 ₽</span>
+                    </div>
+                    <a href="index.html" class="back-link">
+                        <i class="fas fa-chevron-left"></i> Вернуться в магазин
+                    </a>
+                    <button class="btn-checkout">Оформить заказ <i class="fas fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="index.html" class="footer-logo">
+                        <div class="logo-icon">
+                            <span class="logo-text">fib</span>
+                            <span class="logo-o">o</span>
+                        </div>
+                        <span class="logo-subtitle">pasta bar</span>
+                    </a>
+                    <div class="footer-links">
+                        <a href="#">Категории</a>
+                        <a href="#">Правовая информация</a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Мы в соцсетях</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-youtube"></i> YouTube</a>
+                        <a href="#"><i class="fab fa-facebook-f"></i> Facebook</a>
+                        <a href="#"><i class="fab fa-instagram"></i> Instagram</a>
+                        <a href="#"><i class="fab fa-vk"></i> ВКонтакте</a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Остались вопросы? А мы всегда на связи:</h4>
+                    <div class="social-icons">
+                        <a href="#" class="social-icon"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-telegram"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-viber"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-vk"></i></a>
+                    </div>
+                    <a href="tel:84993918449" class="footer-phone">8 499 391-84-49</a>
+                    <button class="btn-callback">Заказать звонок</button>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p class="copyright">Наша пицца приносит счастье © 2021</p>
+                <div class="footer-watermark">pizza pasta fibo</div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/cart.js"></script>
+</body>
+</html>
